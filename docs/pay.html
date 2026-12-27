@@ -98,7 +98,7 @@
             }
           },
           handler: function (response) {
-            st.textContent = 'Verifying UPI payment & issuing lifetime license key...';
+            st.textContent = 'Verifying payment & issuing lifetime license key...';
             fetch(apiBase + '/api/v1/razorpay/verify-payment', {
               method: 'POST',
               headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
@@ -124,13 +124,13 @@
           },
           modal: {
             ondismiss: function () {
-              st.textContent = 'UPI checkout dismissed. Tap Pay via UPI to retry.';
+              st.textContent = 'Checkout closed. Tap Pay ' + inrLabel + ' Now to retry.';
             }
           }
         });
         rzp.on('payment.failed', function (resp) {
-          var reason = (resp && resp.error && (resp.error.description || resp.error.reason)) || 'UPI payment failed';
-          st.textContent = reason + ' \u2014 tap Pay via UPI or VERIFY PAYMENT.';
+          var reason = (resp && resp.error && (resp.error.description || resp.error.reason)) || 'Payment failed';
+          st.textContent = reason + ' \u2014 tap Pay ' + inrLabel + ' Now or VERIFY PAYMENT.';
         });
         rzp.open();
       };
