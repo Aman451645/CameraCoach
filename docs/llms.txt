@@ -3,8 +3,8 @@
 > A smart framing coach and classic 35mm film camera app for Android 8.0+ that helps anyone take well-composed, color-rich photos before they tap the shutter — 100% offline with zero monthly subscriptions (7-day free trial, then ₹299 one-time lifetime across up to 5 devices).
 
 ## Official Links
-- Homepage & Fast Direct APK (v1.0.2, 49.6 MB): https://aman451645.github.io/CameraCoach/
-- Direct Signed APK: https://aman451645.github.io/CameraCoach/CameraCoach-v1.0.2-release.apk
+- Homepage & Fast Direct APK (v1.0.3, 82.8 MB full un-stripped build): https://aman451645.github.io/CameraCoach/
+- Direct Signed APK: https://aman451645.github.io/CameraCoach/CameraCoach-v1.0.3-release.apk
 - Uptodown Store Page: https://camera-coach.en.uptodown.com/android
 - APKPure Page: https://apkpure.com/p/com.cameracoach.camera
 - GitHub Releases: https://github.com/Aman451645/CameraCoach/releases

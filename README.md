@@ -6,10 +6,9 @@
 
 <p align="center">
   <a href="https://aman451645.github.io/CameraCoach/"><strong>Official Download Site</strong></a> &middot;
-  <a href="https://aman451645.github.io/CameraCoach/CameraCoach-v1.0.2-release.apk"><strong>Direct APK v1.0.2 (49.6 MB)</strong></a> &middot;
+  <a href="https://aman451645.github.io/CameraCoach/CameraCoach-v1.0.3-release.apk"><strong>Direct APK v1.0.3 (82.8 MB Full Build)</strong></a> &middot;
   <a href="https://camera-coach.en.uptodown.com/android"><strong>Uptodown</strong></a> &middot;
-  <a href="https://apkpure.com/p/com.cameracoach.camera"><strong>APKPure</strong></a> &middot;
-  <a href="https://www.virustotal.com/gui/file/97c3a9cd89711e7efc23ccc6257b988eb746eab437f648f3d9c8196149351e08"><strong>VirusTotal 0/67 Clean</strong></a>
+  <a href="https://apkpure.com/p/com.cameracoach.camera"><strong>APKPure</strong></a>
 </p>
 
 ---
@@ -34,7 +33,7 @@ Most phone camera apps only offer filters *after* you've already taken a crooked
 </p>
 
 ### Download &amp; Verification
-- **Latest APK (v1.0.2, build 3, arm64-v8a):** [Download directly](https://aman451645.github.io/CameraCoach/CameraCoach-v1.0.2-release.apk)
-- **APK SHA-256:** `97c3a9cd89711e7efc23ccc6257b988eb746eab437f648f3d9c8196149351e08`
+- **Latest APK (v1.0.3, build 4, arm64-v8a full un-stripped):** [Download directly](https://aman451645.github.io/CameraCoach/CameraCoach-v1.0.3-release.apk)
+- **APK SHA-256:** `0a797e4651d1dd21b9a3c5a9590fdac752dd16d4247a43ea9bf5b321e9a39832`
 - **Signing Cert SHA-256:** `a85385a638bf3197f5576009306a310eff4ae2f1841261b4be854010474d8c72`
-- **VirusTotal Scan (v1.0.2):** [0 / 67 Clean](https://www.virustotal.com/gui/file/97c3a9cd89711e7efc23ccc6257b988eb746eab437f648f3d9c8196149351e08)
+- **Previous VirusTotal (v1.0.2):** [0 / 67 Clean](https://www.virustotal.com/gui/file/97c3a9cd89711e7efc23ccc6257b988eb746eab437f648f3d9c8196149351e08)
