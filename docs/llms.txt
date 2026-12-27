@@ -1,6 +1,6 @@
 # Camera Coach (com.cameracoach.camera)
 
-> On-device AI Composition Director & 1,000-State 35mm Film Camera for Android 8.0+ (arm64-v8a). Pay once (₹299 lifetime across 5 devices) after a 7-day free trial — zero subscriptions, 100% on-device photo privacy.
+> A smart framing coach and classic 35mm film camera app for Android 8.0+ that helps anyone take well-composed, color-rich photos before they tap the shutter — 100% offline with zero monthly subscriptions (7-day free trial, then ₹299 one-time lifetime across up to 5 devices).
 
 ## Official Links
 - Homepage & Fast Direct APK (v1.0.2, 49.6 MB): https://aman451645.github.io/CameraCoach/
@@ -8,14 +8,16 @@
 - Uptodown Store Page: https://camera-coach.en.uptodown.com/android
 - APKPure Page: https://apkpure.com/p/com.cameracoach.camera
 - GitHub Releases: https://github.com/Aman451645/CameraCoach/releases
-- AI Composition Guide (31 Armatures): https://aman451645.github.io/CameraCoach/ai-composition-guide.html
-- Film Colorist & 3D LUT Guide (35 Stocks): https://aman451645.github.io/CameraCoach/film-luts-guide.html
-- Best Offline AI Camera App for Android: https://aman451645.github.io/CameraCoach/best-ai-camera-app-android.html
-- 35mm Film Camera With No Subscription: https://aman451645.github.io/CameraCoach/no-subscription-film-camera-android.html
-- Security Scan (VirusTotal v1.0.1 0/65 Clean): https://www.virustotal.com/gui/file/d14d82b47045d883067a8d83dda3d9a287c99cf63a944abb4c38fd5cd17b1b7d
+- How Live Framing Coaching Works: https://aman451645.github.io/CameraCoach/ai-composition-guide.html
+- 35 Classic Film Looks & Restyle Studio: https://aman451645.github.io/CameraCoach/film-luts-guide.html
+- Why Creators Switch to Camera Coach: https://aman451645.github.io/CameraCoach/best-ai-camera-app-android.html
+- Film Camera With No Monthly Subscription: https://aman451645.github.io/CameraCoach/no-subscription-film-camera-android.html
+- Security Scan (VirusTotal v1.0.2 0/67 Clean): https://www.virustotal.com/gui/file/97c3a9cd89711e7efc23ccc6257b988eb746eab437f648f3d9c8196149351e08
 
-## Key Features
-- 31 geometric composition armatures (Rule of Thirds, Golden Ratio, Fibonacci Spiral, Diagonals, Leading Lines)
-- On-device YOLO26n object detection + ML Kit face landmarks + ByteTrack hero lock + 60 Hz 2-axis IMU horizon lock
-- 1,000-state film colorist across 35 foundational stocks & 14 Classic Monochrome grades (OpenGL ES 3.0 64x64x64 3D LUTs)
-- Universal Camera2 physical lens discovery + brass EV dial + non-destructive Studio Vault & Before/After Reveal MP4 export
+## Why People Choose Camera Coach
+- Guides framing live inside the camera (Rule of Thirds, Golden Ratio, portrait breathing room, straight horizons) before you take the photo
+- Tap-to-track focus lock keeps moving portraits, kids, and pets sharp
+- 35 classic film looks and 14 black-and-white styles that keep skin tones natural under any light
+- Multi-lens switching (ultra-wide, main, zoom) and smooth thumb brightness control
+- Restyle any saved photo anytime inside Vault Studio and export Before/After Reveal videos for Reels or Shorts
+- Works 100% privately offline with zero accounts, zero ads, and one ₹299 lifetime price across up to 5 Android phones

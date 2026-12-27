@@ -50,11 +50,11 @@
   </Program_Info>
   <Program_Descriptions>
     <English>
-      <Keywords>android camera app, ai photography coach, composition guide, rule of thirds, golden ratio, film camera, 3d lut, monochrome</Keywords>
-      <Char_Desc_45>AI Composition Director &amp; Film Camera</Char_Desc_45>
-      <Char_Desc_80>Real-time AI composition director &amp; 1,000-state film colorist on your phone.</Char_Desc_80>
-      <Char_Desc_250>Camera Coach combines 31 live geometric framing guides, on-device YOLO26n + ML Kit hero tracking, 60 Hz IMU horizon leveling, and a 1,000-state 35mm film 3D LUT colorist for Android. 7-day free trial and ₹299 one-time lifetime unlock.</Char_Desc_250>
-      <Char_Desc_450>Camera Coach is an on-device AI composition director and analog film camera for Android (com.cameracoach.camera). Features 31 live geometric armatures, YOLO26n + ML Kit subject tracking, 35 film stocks, 14 monochrome looks powered by OpenGL ES 3.0 64x64x64 3D LUTs, Camera2 multi-lens controls, non-destructive Vault re-grading, and animated Before/After Reveal MP4 export. Includes a 7-day free trial and a one-time ₹299 lifetime pass across 5 devices.</Char_Desc_450>
+      <Keywords>android camera app, photo framing helper, photography coach, rule of thirds, golden ratio, film camera, black and white camera, no subscription camera</Keywords>
+      <Char_Desc_45>Live Framing Coach &amp; Film Camera</Char_Desc_45>
+      <Char_Desc_80>Get better photo framing live &amp; 35 classic film looks on Android. Pay once.</Char_Desc_80>
+      <Char_Desc_250>Camera Coach helps Android photographers get balanced framing, straight horizons, and rich 35mm film looks the moment they shoot — 100% private and offline. Try 7 days free, then ₹299 once for lifetime access across up to 5 phones.</Char_Desc_250>
+      <Char_Desc_450>Stop deleting crooked or dull phone photos. Camera Coach (com.cameracoach.camera) coaches your framing live before you press the shutter with 31 smart guides, level checks, and moving-subject focus lock, paired with 35 classic film looks and 14 black-and-white styles that flatten-proof portraits and sunsets. Restyle any photo later, export Before/After videos, and unlock forever for ₹299 once across 5 Android phones after a 7-day free trial.</Char_Desc_450>
     </English>
   </Program_Descriptions>
   <Web_Info>
