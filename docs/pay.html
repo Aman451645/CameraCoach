@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Camera Coach UPI Checkout</title>
+  <title>Camera Coach Checkout</title>
   <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
   <style>
     body { background:#0B0B0D; color:#F5F5F7; font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; margin:0; padding:24px; }
@@ -22,19 +22,19 @@
 </head>
 <body>
   <div class="card">
-    <div class="brand">Camera Coach UPI Checkout</div>
+    <div class="brand">Camera Coach Lifetime Checkout</div>
     <h1 id="planTitle">Camera Coach Lifetime</h1>
     <div class="meta" id="planMeta">Preparing checkout...</div>
     <div class="box">
       <div class="row"><span>Plan</span><strong id="rowPlan">Camera Coach Lifetime</strong></div>
-      <div class="row"><span>Payment Method</span><span>UPI Only (GPay / PhonePe / Paytm)</span></div>
+      <div class="row"><span>Payment Methods</span><span>UPI (GPay/PhonePe/Paytm) &middot; Cards &middot; Wallets</span></div>
       <div class="row"><span>Total Due</span><span class="price" id="rowPrice">&#8377;299</span></div>
     </div>
     <div class="note">
-      One-time payment &mdash; no recurring subscription. After UPI confirmation, your <strong>COACH-...</strong> lifetime license key activates in-app immediately and is emailed to your account.
+      One-time payment &mdash; no recurring subscription. After payment confirmation, your <strong>COACH-...</strong> lifetime license key activates in-app immediately and is emailed to your account.
     </div>
-    <div class="status" id="checkoutStatus">Opening Razorpay UPI checkout...</div>
-    <button class="btn" id="payUpiBtn" type="button" onclick="openUpiCheckout()">Pay &#8377;299 via UPI</button>
+    <div class="status" id="checkoutStatus">Opening Razorpay checkout...</div>
+    <button class="btn" id="payUpiBtn" type="button" onclick="openUpiCheckout()">Pay &#8377;299 Now</button>
   </div>
 
   <script>
@@ -63,7 +63,7 @@
       document.getElementById('rowPrice').textContent = inrLabel;
       document.getElementById('planMeta').textContent =
         'One-Time Lifetime Access' + (email ? (' \u00B7 ' + email) : '');
-      document.getElementById('payUpiBtn').textContent = 'Pay ' + inrLabel + ' via UPI';
+      document.getElementById('payUpiBtn').textContent = 'Pay ' + inrLabel + ' Now';
 
       window.openUpiCheckout = function () {
         var st = document.getElementById('checkoutStatus');
@@ -75,7 +75,7 @@
           st.textContent = 'Could not load Razorpay SDK. Check network connection and retry.';
           return;
         }
-        st.textContent = 'Complete payment in your UPI app...';
+        st.textContent = 'Complete payment in Razorpay (UPI, Card, NetBanking or Wallet)...';
         var rzp = new Razorpay({
           key: keyId,
           amount: amount,
@@ -90,13 +90,9 @@
           config: {
             display: {
               hide: [
-                { method: 'card' },
-                { method: 'netbanking' },
-                { method: 'wallet' },
                 { method: 'emi' },
                 { method: 'paylater' },
-                { method: 'cardless_emi' },
-                { method: 'app' }
+                { method: 'cardless_emi' }
               ],
               preferences: { show_default_blocks: true }
             }

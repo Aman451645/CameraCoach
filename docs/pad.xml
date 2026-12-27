@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<XML_DIZ_INFO>
+  <MASTER_PAD_VERSION_INFO>
+    <MASTER_PAD_VERSION>3.11</MASTER_PAD_VERSION>
+    <MASTER_PAD_EDITOR>Camera Coach Release Pipeline</MASTER_PAD_EDITOR>
+    <MASTER_PAD_INFO>Portable Application Description for Camera Coach (Android)</MASTER_PAD_INFO>
+  </MASTER_PAD_VERSION_INFO>
+  <Company_Info>
+    <Company_Name>Aman Sahu</Company_Name>
+    <Address_1>Whitefield, Bengaluru</Address_1>
+    <City_Town>Bengaluru</City_Town>
+    <State_Province>Karnataka</State_Province>
+    <Postal_Code>560048</Postal_Code>
+    <Country>India</Country>
+    <Company_WebSite_URL>https://aman451645.github.io/CameraCoach/</Company_WebSite_URL>
+    <Contact_Info>
+      <Author_First_Name>Aman</Author_First_Name>
+      <Author_Last_Name>Sahu</Author_Last_Name>
+      <Author_Email>amansahu4516@gmail.com</Author_Email>
+      <Contact_First_Name>Aman</Contact_First_Name>
+      <Contact_Last_Name>Sahu</Contact_Last_Name>
+      <Contact_Email>amansahu4516@gmail.com</Contact_Email>
+    </Contact_Info>
+    <Support_Info>
+      <General_Email>amansahu4516@gmail.com</General_Email>
+      <Support_Email>amansahu4516@gmail.com</Support_Email>
+    </Support_Info>
+  </Company_Info>
+  <Program_Info>
+    <Program_Name>Camera Coach</Program_Name>
+    <Program_Version>1.0.1</Program_Version>
+    <Program_Release_Month>12</Program_Release_Month>
+    <Program_Release_Day>18</Program_Release_Day>
+    <Program_Release_Year>2026</Program_Release_Year>
+    <Program_Cost_Dollars>4.00</Program_Cost_Dollars>
+    <Program_Cost_Other_Code>INR</Program_Cost_Other_Code>
+    <Program_Cost_Other>299</Program_Cost_Other>
+    <Program_Type>Shareware</Program_Type>
+    <Program_Release_Status>Major Update</Program_Release_Status>
+    <Program_Install_Support>Install and Uninstall</Program_Install_Support>
+    <Program_OS_Support>Android</Program_OS_Support>
+    <Program_Language>English</Program_Language>
+    <Program_Category_Class>Audio &amp; Multimedia::Photography</Program_Category_Class>
+    <Program_System_Requirements>Android 8.0+ (arm64-v8a)</Program_System_Requirements>
+    <File_Info>
+      <File_Size_Bytes>51970763</File_Size_Bytes>
+      <File_Size_K>50753</File_Size_K>
+      <File_Size_MB>49.56</File_Size_MB>
+    </File_Info>
+  </Program_Info>
+  <Program_Descriptions>
+    <English>
+      <Keywords>android camera app, ai photography coach, composition guide, rule of thirds, golden ratio, film camera, 3d lut, monochrome</Keywords>
+      <Char_Desc_45>AI Composition Director &amp; Film Camera</Char_Desc_45>
+      <Char_Desc_80>Real-time AI composition director &amp; 1,000-state film colorist on your phone.</Char_Desc_80>
+      <Char_Desc_250>Camera Coach combines 31 live geometric framing guides, on-device YOLO26n + ML Kit hero tracking, 60 Hz IMU horizon leveling, and a 1,000-state 35mm film 3D LUT colorist for Android. 7-day free trial and ₹299 one-time lifetime unlock.</Char_Desc_250>
+      <Char_Desc_450>Camera Coach is an on-device AI composition director and analog film camera for Android (com.cameracoach.camera). Features 31 live geometric armatures, YOLO26n + ML Kit subject tracking, 35 film stocks, 14 monochrome looks powered by OpenGL ES 3.0 64x64x64 3D LUTs, Camera2 multi-lens controls, non-destructive Vault re-grading, and animated Before/After Reveal MP4 export. Includes a 7-day free trial and a one-time ₹299 lifetime pass across 5 devices.</Char_Desc_450>
+    </English>
+  </Program_Descriptions>
+  <Web_Info>
+    <Application_URLs>
+      <Application_Info_URL>https://aman451645.github.io/CameraCoach/</Application_Info_URL>
+      <Application_Order_URL>https://aman451645.github.io/CameraCoach/#pricing</Application_Order_URL_>
+      <Application_Screenshot_URL>https://aman451645.github.io/CameraCoach/assets/screenshot_1.png</Application_Screenshot_URL>
+      <Application_Icon_URL>https://aman451645.github.io/CameraCoach/assets/icon_512x512.png</Application_Icon_URL>
+      <Application_XML_File_URL>https://aman451645.github.io/CameraCoach/pad.xml</Application_XML_File_URL>
+    </Application_URLs>
+    <Download_URLs>
+      <Primary_Download_URL>https://aman451645.github.io/CameraCoach/CameraCoach-v1.0.1-release.apk</Primary_Download_URL>
+      <Secondary_Download_URL>https://github.com/Aman451645/CameraCoach/releases/download/v1.0.1/CameraCoach-v1.0.1-release.apk</Secondary_Download_URL>
+    </Download_URLs>
+  </Web_Info>
+</XML_DIZ_INFO>
