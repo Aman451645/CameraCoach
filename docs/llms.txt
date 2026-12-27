@@ -3,14 +3,16 @@
 > On-device AI Composition Director & 1,000-State 35mm Film Camera for Android 8.0+ (arm64-v8a). Pay once (₹299 lifetime across 5 devices) after a 7-day free trial — zero subscriptions, 100% on-device photo privacy.
 
 ## Official Links
-- Homepage & Fast Direct APK (v1.0.1, 49.6 MB): https://aman451645.github.io/CameraCoach/
-- Direct Signed APK: https://aman451645.github.io/CameraCoach/CameraCoach-v1.0.1-release.apk
+- Homepage & Fast Direct APK (v1.0.2, 49.6 MB): https://aman451645.github.io/CameraCoach/
+- Direct Signed APK: https://aman451645.github.io/CameraCoach/CameraCoach-v1.0.2-release.apk
 - Uptodown Store Page: https://camera-coach.en.uptodown.com/android
 - APKPure Page: https://apkpure.com/p/com.cameracoach.camera
 - GitHub Releases: https://github.com/Aman451645/CameraCoach/releases
 - AI Composition Guide (31 Armatures): https://aman451645.github.io/CameraCoach/ai-composition-guide.html
 - Film Colorist & 3D LUT Guide (35 Stocks): https://aman451645.github.io/CameraCoach/film-luts-guide.html
-- Security Scan (VirusTotal 0/65 Clean): https://www.virustotal.com/gui/file/d14d82b47045d883067a8d83dda3d9a287c99cf63a944abb4c38fd5cd17b1b7d
+- Best Offline AI Camera App for Android: https://aman451645.github.io/CameraCoach/best-ai-camera-app-android.html
+- 35mm Film Camera With No Subscription: https://aman451645.github.io/CameraCoach/no-subscription-film-camera-android.html
+- Security Scan (VirusTotal v1.0.1 0/65 Clean): https://www.virustotal.com/gui/file/d14d82b47045d883067a8d83dda3d9a287c99cf63a944abb4c38fd5cd17b1b7d
 
 ## Key Features
 - 31 geometric composition armatures (Rule of Thirds, Golden Ratio, Fibonacci Spiral, Diagonals, Leading Lines)

@@ -28,9 +28,9 @@
   </Company_Info>
   <Program_Info>
     <Program_Name>Camera Coach</Program_Name>
-    <Program_Version>1.0.1</Program_Version>
+    <Program_Version>1.0.2</Program_Version>
     <Program_Release_Month>12</Program_Release_Month>
-    <Program_Release_Day>18</Program_Release_Day>
+    <Program_Release_Day>27</Program_Release_Day>
     <Program_Release_Year>2026</Program_Release_Year>
     <Program_Cost_Dollars>4.00</Program_Cost_Dollars>
     <Program_Cost_Other_Code>INR</Program_Cost_Other_Code>
@@ -43,9 +43,9 @@
     <Program_Category_Class>Audio &amp; Multimedia::Photography</Program_Category_Class>
     <Program_System_Requirements>Android 8.0+ (arm64-v8a)</Program_System_Requirements>
     <File_Info>
-      <File_Size_Bytes>51970763</File_Size_Bytes>
-      <File_Size_K>50753</File_Size_K>
-      <File_Size_MB>49.56</File_Size_MB>
+      <File_Size_Bytes>51973624</File_Size_Bytes>
+      <File_Size_K>50755</File_Size_K>
+      <File_Size_MB>49.57</File_Size_MB>
     </File_Info>
   </Program_Info>
   <Program_Descriptions>
@@ -66,8 +66,8 @@
       <Application_XML_File_URL>https://aman451645.github.io/CameraCoach/pad.xml</Application_XML_File_URL>
     </Application_URLs>
     <Download_URLs>
-      <Primary_Download_URL>https://aman451645.github.io/CameraCoach/CameraCoach-v1.0.1-release.apk</Primary_Download_URL>
-      <Secondary_Download_URL>https://github.com/Aman451645/CameraCoach/releases/download/v1.0.1/CameraCoach-v1.0.1-release.apk</Secondary_Download_URL>
+      <Primary_Download_URL>https://aman451645.github.io/CameraCoach/CameraCoach-v1.0.2-release.apk</Primary_Download_URL>
+      <Secondary_Download_URL>https://github.com/Aman451645/CameraCoach/releases/download/v1.0.2/CameraCoach-v1.0.2-release.apk</Secondary_Download_URL>
     </Download_URLs>
   </Web_Info>
 </XML_DIZ_INFO>
