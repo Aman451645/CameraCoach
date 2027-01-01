@@ -16,10 +16,10 @@
       </a>
       <nav class="nav-links" aria-label="Primary Navigation">
         <a href="index.html">Home</a>
-        <a href="index.html#pricing">Lifetime Access</a>
+        <a href="index.html#pricing">Pricing</a>
         <a href="terms.html">Terms</a>
-        <a href="refund-policy.html">Refund Policy</a>
-        <a href="contact.html">Contact Us</a>
+        <a href="refund-policy.html">Refunds</a>
+        <a href="contact.html">Contact</a>
       </nav>
     </div>
   </header>
@@ -27,50 +27,58 @@
   <main class="container legal-main">
     <div class="legal-card">
       <h1>Privacy Policy</h1>
-      <p style="color: var(--muted);">Last updated: December 17, 2026</p>
+      <p style="color: var(--muted);">Last updated: January 1, 2027</p>
 
       <p>
         This Privacy Policy explains how <strong>Camera Coach</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, &ldquo;us&rdquo;), operated by Aman Sahu,
-        handles information when you use our Android camera application (<code>com.cameracoach.camera</code>) and website.
+        handles information when you use our Android camera application (<code>com.cameracoach.camera</code>) and website (<code>https://aman451645.github.io/CameraCoach/</code>).
       </p>
 
-      <h2>1. Photos, Camera &amp; On-Device AI</h2>
+      <h2>1. Photos, Camera &amp; On-Device Processing</h2>
       <ul>
-        <li>All photo processing, composition coaching, object/face framing analysis, and film LUT color grading run <strong>100% locally on your Android device</strong>.</li>
-        <li>We do <strong>not</strong> upload, view, store, or train AI models on photos or camera frames you capture.</li>
-        <li>Camera and Storage/Media permissions are used solely to operate the viewfinder and save photos/reveals to your device gallery.</li>
+        <li>All photo capture, composition framing analysis, subject segmentation, and film color grading execute <strong>100% locally on your Android device</strong> using bundled on-device libraries (ONNX Runtime, Android CameraX/Camera2, OpenGL ES 3.0, and on-device Google ML Kit).</li>
+        <li>We do <strong>not</strong> upload, view, store, sell, or train models on your photos, videos, or camera frames.</li>
+        <li><code>CAMERA</code> permission is used solely for the live viewfinder and photo capture. On Android 9 and below, legacy storage permission (<code>WRITE_EXTERNAL_STORAGE</code>, <code>maxSdkVersion="28"</code>) is used only to save captured images and reveal videos to your gallery. Camera Coach does <strong>not</strong> request location permissions, contacts, microphone recording, or third-party ad SDKs.</li>
       </ul>
 
-      <h2>2. Lifetime License, Email &amp; Device Verification</h2>
-      <p>When you activate a 7-day trial or purchase the &#8377;299 Camera Coach Lifetime license, we collect only the minimum data needed to issue and verify your license:</p>
+      <h2>2. Data Collected for Trial &amp; Lifetime Entitlements</h2>
+      <p>When you start an optional 7-day free trial or activate/restore a paid lifetime unlock, we collect only the minimum data strictly required for app functionality, license delivery, and fraud prevention (never sold or shared for advertising):</p>
       <ul>
-        <li><strong>Account Email Address</strong>: Used to associate your <code>COACH-...</code> lifetime license key, payment receipt, and support requests.</li>
-        <li><strong>One-Way Hardware Device Digest (Fingerprint)</strong>: A cryptographic SHA-256 hash generated locally on-device to enforce device seat limits (up to 5 personal devices per lifetime license).</li>
-        <li><strong>App Signing Digest</strong>: Verified locally and during license checks to protect against tampered builds.</li>
+        <li><strong>Email Address (Optional until trial/direct activation):</strong> Used solely to associate and deliver a 7-day trial or direct <code>COACH-...</code> license key, handle license recovery, and answer support or deletion requests.</li>
+        <li><strong>Device or Other Identifiers (Security &amp; Fraud Prevention):</strong> A local one-way SHA-256 hardware digest, Android Keystore hardware-backed public key digest, and app signing certificate SHA-256 digest used strictly to verify authentic builds, enforce trial anti-abuse limits, and manage permitted personal device seats.</li>
+        <li><strong>Purchase History / Entitlement State:</strong> Order confirmation tokens or status received from <strong>Google Play Billing</strong> (for Google Play installs) or <strong>Razorpay</strong> (for direct website/third-party store installs).</li>
       </ul>
 
-      <h2>3. Payments</h2>
-      <p>
-        Payments are processed securely by <strong>Razorpay</strong> (UPI via Google Pay, PhonePe, Paytm, BHIM, plus Cards, NetBanking, and Wallets).
-        We do <strong>not</strong> collect or store your card numbers, UPI PINs, or bank credentials on our servers.
-      </p>
+      <h2>3. Payments (Google Play &amp; Direct Releases)</h2>
+      <ul>
+        <li><strong>Google Play Store Version:</strong> All in-app purchases (<code>cameracoach_lifetime_299</code>) are processed natively by <strong>Google Play Billing</strong> under Google Play&rsquo;s terms and security controls. We never receive or store your card, bank, or UPI PIN details.</li>
+        <li><strong>Direct APK Releases (Website / Independent Stores):</strong> One-time &#8377;299 payments are processed securely via <strong>Razorpay</strong> (UPI, Cards, NetBanking, Wallets). We do not collect or store payment instrument credentials.</li>
+        <li><strong>Encryption in Transit:</strong> All licensing network requests communicate strictly over HTTPS/TLS (`cameracoach-licensing.onrender.com`), with cleartext traffic disabled in release builds.</li>
+      </ul>
 
-      <h2>4. Data Retention &amp; Deletion</h2>
+      <h2>4. Account &amp; Data Deletion Policy</h2>
+      <ul>
+        <li>Using the camera does not require an ongoing user account, and your photos/videos never leave your device.</li>
+        <li>If you entered an email address for a 7-day free trial or direct license and want your email and server license association deleted, submit a request by emailing <a href="mailto:amansahu4516@gmail.com?subject=Camera%20Coach%20Account%20and%20Data%20Deletion%20Request">amansahu4516@gmail.com</a> or visiting our <a href="contact.html#deletion">Account &amp; Data Deletion page</a>.</li>
+        <li>Verified deletion requests are completed within <strong>7 days</strong>. Only minimal anonymized/statutory transaction references required by applicable tax or anti-fraud law may be retained where legally mandated.</li>
+      </ul>
+
+      <h2>5. Children&rsquo;s Privacy</h2>
       <p>
-        License records are retained for lifetime license restoration and statutory billing compliance. You may request account or license data deletion via our <a href="contact.html">Contact Us</a> page.
+        Camera Coach is intended for general audiences aged <strong>13 and older</strong> (and 18+ for financial checkout) and is not directed at children under 13. We do not knowingly collect personal information from children.
       </p>
     </div>
   </main>
 
   <footer>
     <div class="container footer-row">
-      <div>&copy; 2026 Camera Coach &middot; Developed by Aman Sahu</div>
+      <div>&copy; 2027 Camera Coach &middot; Aman Sahu</div>
       <div class="footer-links">
         <a href="index.html">Home</a>
-        <a href="privacy-policy.html">Privacy Policy</a>
-        <a href="terms.html">Terms &amp; Conditions</a>
-        <a href="refund-policy.html">Refund Policy</a>
-        <a href="contact.html">Contact Us</a>
+        <a href="privacy-policy.html">Privacy</a>
+        <a href="terms.html">Terms</a>
+        <a href="refund-policy.html">Refunds</a>
+        <a href="contact.html">Contact</a>
       </div>
     </div>
   </footer>
